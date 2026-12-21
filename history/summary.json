@@ -6,15 +6,15 @@
     "slug": "su2umarathon",
     "status": "up",
     "uptime": "99.98%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.91%",
     "time": 254,
-    "timeDay": 1263,
-    "timeWeek": 600,
-    "timeMonth": 335,
-    "timeYear": 279,
+    "timeDay": 1270,
+    "timeWeek": 589,
+    "timeMonth": 340,
+    "timeYear": 280,
     "dailyMinutesDown": {
       "2026-05-10": 47,
       "2026-06-03": 68,
@@ -22,8 +22,7 @@
       "2026-06-07": 27,
       "2026-06-10": 85,
       "2026-06-11": 162,
-      "2026-07-23": 65,
-      "2026-12-20": 5
+      "2026-07-23": 65
     }
   }
 ]
